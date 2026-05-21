@@ -1,0 +1,7 @@
+dist/
+bin/
+node_modules/
+coverage/
+.DS_Store
+*.local
+.env
